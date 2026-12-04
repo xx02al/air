@@ -160,6 +160,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./markdown.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Markdown</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./cli.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Command line</span></a>
   </div>
@@ -285,7 +291,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#disabling-formatting" id="toc-disabling-formatting" class="nav-link" data-scroll-target="#disabling-formatting">Disabling formatting</a>
   <ul class="collapse">
-  <li><a href="#skip-comments" id="toc-skip-comments" class="nav-link" data-scroll-target="#skip-comments">Skip comments</a></li>
+  <li><a href="#formatter-skip-comments" id="toc-formatter-skip-comments" class="nav-link" data-scroll-target="#formatter-skip-comments">Skip comments</a></li>
   <li><a href="#skip-configuration" id="toc-skip-configuration" class="nav-link" data-scroll-target="#skip-configuration">Skip configuration</a></li>
   <li><a href="#line-endings" id="toc-line-endings" class="nav-link" data-scroll-target="#line-endings">Line endings</a></li>
   </ul></li>
@@ -838,8 +844,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="disabling-formatting" class="level1">
 <h1>Disabling formatting</h1>
-<section id="skip-comments" class="level2">
-<h2 class="anchored" data-anchor-id="skip-comments">Skip comments</h2>
+<section id="formatter-skip-comments" class="level2">
+<h2 class="anchored" data-anchor-id="formatter-skip-comments">Skip comments</h2>
 <p>Air supports two special comments to disable formatting, <code># fmt: skip</code> and <code># fmt: skip file</code>.</p>
 <p><code># fmt: skip</code> skips formatting for the following syntax node (including all of its children).</p>
 <div class="sourceCode" id="cb52"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb52-1"><a href="#cb52-1" aria-hidden="true" tabindex="-1"></a><span class="co"># This skips formatting for `list()` and its arguments, retaining the manual alignment</span></span>
